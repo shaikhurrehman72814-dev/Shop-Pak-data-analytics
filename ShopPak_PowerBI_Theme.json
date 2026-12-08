@@ -1,0 +1,31 @@
+{
+  "name": "ShopPak Orange & Black",
+  "dataColors": ["#F85606", "#212121", "#D32F2F", "#2E7D32", "#FF8A50", "#757575", "#FFB38A", "#9E9E9E"],
+  "background": "#FFFFFF",
+  "foreground": "#212121",
+  "tableAccent": "#F85606",
+  "good": "#2E7D32",
+  "neutral": "#F85606",
+  "bad": "#D32F2F",
+  "maximum": "#D32F2F",
+  "center": "#F85606",
+  "minimum": "#FFE0D1",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#212121" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#212121" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#F85606" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{ "show": true, "fontColor": { "solid": { "color": "#212121" } } }],
+        "border": [{ "show": false }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F5F5F5" } }, "transparency": 0 }]
+      }
+    }
+  }
+}
