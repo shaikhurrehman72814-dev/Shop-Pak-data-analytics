@@ -254,3 +254,11 @@ streamlit run app.py
 - **Visualisation and UX:** interactive filtering, brand-consistent design, a standalone JavaScript dashboard.
 - **Business communication:** problem framing, findings separated from recommendations, a presentation script, and documented limitations.
 - **BI tooling knowledge:** Power BI data model, DAX and Power Query design (documented, not executed).
+
+---
+
+## Author
+
+**Abdul Rehman Shaikh**  
+**DATA ANALYST**  
+GitHub: [shaikhurrehman72814-dev](https://github.com/shaikhurrehman72814-dev)
