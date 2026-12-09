@@ -28,14 +28,15 @@
 
 ## Interactive Dashboards
 
-There is no hosted public demo yet. Two dashboards run locally:
+### 🌐 Live Dashboard
 
-| Dashboard | File | How to open |
-|---|---|---|
-| **Streamlit app** (8 tabs, global filters) | [`app.py`](app.py) | `streamlit run app.py`, opens in the browser (see [How to Run](#how-to-run)) |
-| **Standalone HTML dashboard** (4 pages, cross-filtering, Power BI-style layout) | [`ShopPak_PowerBI_Dashboard.html`](ShopPak_PowerBI_Dashboard.html) | Download and double-click. GitHub shows HTML as source code, so it will not render in the repo view. It loads Chart.js from a CDN, so it needs an internet connection. |
+**[Open ShopPak Interactive Dashboard](https://htmlpreview.github.io/?https://raw.githubusercontent.com/shaikhurrehman72814-dev/Shop-Pak-data-analytics/main/ShopPak%20Analytics%20Dashboard.html)**
 
-Both dashboards use the same 500 orders and the same profit rules.
+The standalone HTML dashboard includes four interactive pages with cross-filtering and a Power BI-style layout. It loads Chart.js from a CDN, so an internet connection is required.
+
+The source file is also available here: [ShopPak Analytics Dashboard.html](ShopPak%20Analytics%20Dashboard.html).
+
+Both dashboard implementations are designed around the same 500-order dataset and documented profit assumptions.
 
 ## Business Problem
 
@@ -190,7 +191,7 @@ These are suggestions drawn from the findings above; none has been tested.
 ShopPak/
 ├── app.py                          # Streamlit dashboard (analysis, charts, forecast, cleaning demo)
 ├── ShopPak_Ecommerce_Data.xlsx     # Dataset: Orders (500 rows) and Customers (200 rows)
-├── ShopPak_PowerBI_Dashboard.html  # Standalone browser dashboard (Chart.js, data embedded)
+├── ShopPak Analytics Dashboard.html  # Standalone browser dashboard (Chart.js, data embedded)
 ├── POWERBI_GUIDE.md                # Power BI blueprint: Power Query M, data model, DAX, page layouts
 ├── ShopPak_PowerBI_Theme.json      # Power BI theme (orange and black)
 ├── PRESENTATION.md                 # 5-minute presentation script
